@@ -5,4 +5,4 @@
 <img width="1117" height="625" alt="Captura de pantalla 2026-12-01 085408" src="https://github.com/user-attachments/assets/15461091-dbc6-434d-8a35-9f0fc40efed0" />
 <h1>Bloquear SSH</h1>
 <img width="1905" height="756" alt="Captura de pantalla 2026-12-01 090543" src="https://github.com/user-attachments/assets/8ba7a364-c4d4-416f-b70b-66b37161bde7" />
-
+<img width="951" height="992" alt="image" src="https://github.com/user-attachments/assets/0be822b7-4734-410c-ba1e-831cd7d7549f" />
